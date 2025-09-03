@@ -1,0 +1,40 @@
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-align: center;
+    padding: 0;
+    background-color:#D92332;
+}
+img {
+    display: block;
+    margin:auto;
+    width: 50%;
+}
+p {
+    font-weight:bold;
+}
+.column {
+    float: left;
+    width: 25%;
+    padding: 50px;
+  }
+  .row::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+    a:link, a:visited {
+      background-color: #ffc526;
+      color: white;
+      padding: 14px 25px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+  }
+  h2{
+    font-size: 28px;
+    border: 2px dashed orangered;
+  }
+  h1{
+    font-size: 40px;
+    border: 4px dashed orangered;
+  }

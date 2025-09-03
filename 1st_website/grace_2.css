@@ -1,0 +1,56 @@
+html{
+    background-color:rgb(255, 145, 0);
+}
+h1{
+  border: 4px dashed rgba(255, 0, 0, 0.575);
+text-align: center;
+font-size: 45px;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 17px;
+}
+ul {
+    list-style-type: none;
+    margin: 70px;
+    padding: 30px;
+  }
+  a:link, a:visited {
+    background-color: #ffc526;
+    color: white;
+    padding: 14px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+  }
+  .links-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px; 
+    margin-top: 8px;
+  } 
+body{
+    margin: auto;
+}
+img{
+display: block;
+margin: auto;
+width:50%;
+padding: 20px;
+}
+.interrogation {
+  display: flex;
+  justify-content: center; 
+  align-items: center;   
+  gap: 20px;              
+}
+
+.main-img {
+  width: 40%;   
+}
+
+.side-img {
+  width: 20%;   
+}

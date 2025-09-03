@@ -1,0 +1,50 @@
+html{
+    background-color:rgb(255, 187, 0);
+}
+h1{
+    text-align: center;
+    font-size: 45px;
+    text-decoration: underline;
+}
+p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 17px;
+    border: 4px dashed rgba(255, 0, 0, 0.575);
+}
+.links-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+  } 
+  a:link, a:visited {
+    background-color: #ffc526;
+    color: white;
+    padding: 14px 25px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+  }
+  img{
+    margin: auto;
+    padding: 20px;
+    display: block;
+}
+.title-container {
+    display: flex;
+    justify-content: center;   
+    align-items: center;      
+    gap: 20px;               
+  }
+  
+  h1 {
+    font-size: 45px;
+    margin: 0;                
+    text-align: center;
+  }
+  
+  .gavel {
+    width: 130px; 
+    height: auto;
+  }
